@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Character encoding for proper text display -->
+    <meta charset="UTF-8" />
+
+    <!-- Ensures compatibility with older versions of Internet Explorer -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <!-- Enables responsive design on mobile and desktop devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Page title shown in the browser tab -->
+    <title>Website Coming Soon Page</title>
+
+    <!-- Main stylesheet for page styling -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Main section wrapping the entire coming-soon content -->
+    <section class="container">
+      <!-- Placeholder image or logo for the coming soon page -->
+      <img
+        src="bghero.png"
+        alt="Coming soon illustration or logo"
+        class="image"
+      />
+
+      <!-- Main heading -->
+      <header>Coming Soon Page</header>
+
+      <!-- Short description about website status -->
+      <p>
+        Our website is currently under construction. We're working hard to
+        improve it and will be ready to launch soon.
+      </p>
+
+      <!-- Countdown timer container -->
+      <div class="time-content">
+        <!-- Days countdown -->
+        <div class="time days">
+          <span class="number"></span>
+          <span class="text">days</span>
+        </div>
+
+        <!-- Hours countdown -->
+        <div class="time hours">
+          <span class="number"></span>
+          <span class="text">hours</span>
+        </div>
+
+        <!-- Minutes countdown -->
+        <div class="time minutes">
+          <span class="number"></span>
+          <span class="text">minutes</span>
+        </div>
+
+        <!-- Seconds countdown -->
+        <div class="time seconds">
+          <span class="number"></span>
+          <span class="text">seconds</span>
+        </div>
+      </div>
+
+      <!-- Email subscription section -->
+      <div class="email-content">
+        <p>Subscribe now to get the latest updates!</p>
+
+        <!-- Email input and submit button -->
+        <div class="input-box">
+          <input type="email" placeholder="Enter your email" />
+          <button>Notify Me</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- JavaScript file for countdown timer and interactions -->
+    <script src="script.js"></script>
+  </body>
+</html>
